@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calc ♡</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="calc-card">
+    <div class="top-row">
+      <span class="title">calc ♡</span>
+      <span class="mini-note"></span>
+    </div>
+
+    <input type="text" id="display" value="0" readonly />
+
+    <div class="keypad">
+      <button type="button" class="soft-btn" onclick="clearAll()">C</button>
+      <button type="button" class="soft-btn" onclick="deleteLast()">⌫</button>
+      <button type="button" class="soft-btn" onclick="addVal('%')">%</button>
+      <button type="button" class="dark-btn" onclick="addVal('/')">÷</button>
+
+      <button type="button" onclick="addVal('7')">7</button>
+      <button type="button" onclick="addVal('8')">8</button>
+      <button type="button" onclick="addVal('9')">9</button>
+      <button type="button" class="dark-btn" onclick="addVal('*')">×</button>
+
+      <button type="button" onclick="addVal('4')">4</button>
+      <button type="button" onclick="addVal('5')">5</button>
+      <button type="button" onclick="addVal('6')">6</button>
+      <button type="button" class="dark-btn" onclick="addVal('-')">−</button>
+
+      <button type="button" onclick="addVal('1')">1</button>
+      <button type="button" onclick="addVal('2')">2</button>
+      <button type="button" onclick="addVal('3')">3</button>
+      <button type="button" class="dark-btn" onclick="addVal('+')">+</button>
+
+      <button type="button" class="zero-btn" onclick="addVal('0')">0</button>
+      <button type="button" onclick="addVal('.')">.</button>
+      <button type="button" class="eq-btn" onclick="calcResult()">=</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
